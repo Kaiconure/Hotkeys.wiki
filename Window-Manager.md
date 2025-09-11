@@ -4,7 +4,7 @@ You can get the latest version of Hotkeys via our [releases page](https://github
 ## Overview
 Hotkeys provides a C++/Win32 window manager feature, wrapped into an addon that can be run right out of your FFXI experience. It gives you a way to bind shortcuts to swap between your alts. It supports 30 unique shortcut slots, and it allows you to bind multiple characters to a single slot. This makes it extremely flexible. 
 
-In these cases simplest case, you can bind two alts to their own hotkeys:
+In the simplest case, you can bind two alts to their own hotkeys:
 
 ```
 hk window set 1 Anakin
