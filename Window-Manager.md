@@ -20,6 +20,15 @@ This will sound a bit confusing, but `n` in the above examples represent the **l
 hk window show
 ```
 
+You could then bind your other accounts to subsequent slots:
+
+```
+hk window set 2 Han Chewy
+hk window set 3 Boba Jango
+```
+
+These would result in binds to `Win+Shift+2` and `Win+Shift+3` respectively.
+
 If you're not a fan of key binds, or just don't like my key binds, you can run commands directly. The same `Luke` and `Leia` setup we discussed above can be duplicated with this command:
 
 ```
