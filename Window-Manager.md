@@ -21,10 +21,11 @@ hk window set 1 Luke Leia
 
 Now, whenever you hit `Win+Shift+1`, the addon will go through the list of `Luke` and `Leia` and activate the window for the first one it finds. This gives you a way to actually tie hotkeys to *accounts* rather than characters.
 
-You can use slot numbers from 0 to 29 (that's the 30 total). The range 0-9 is bound to `Win+Shift+n`; then 10-19 gets `Win+Alt+n`; and finally, 20-29 gets `Win+Ctrl+n`. 
+You can use slot numbers from 0 to 29 (that's the 30 total). The range 0-9 (group 1) is bound to `Win+Shift+n`; then 10-19 (group 2) gets `Win+Alt+n`; and finally, 20-29 (group 3) gets `Win+Ctrl+n`. 
 
 In these cases, the _n_ part is the last digit of the slot number. A bind to slot 5 would get `Win+Shift+5`. A bind to slot 14 would get `Win+Alt+4`. A bind to slot 29 would get `Win+Ctrl+9`.
 
+> **Note** If you don't like `Win+Shift`, `Win+Alt`, or `Win+Ctrl`, check out our [[Window Manager Base Keys]] wiki which describes how to change the base keys assigned to each group.
 
 You can run this command to view the assigned slots and their bindings in a human-readable way:
 
