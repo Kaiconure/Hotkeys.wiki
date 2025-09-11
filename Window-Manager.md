@@ -2,7 +2,7 @@
 You can get the latest version of Hotkeys via our [releases page](https://github.com/Kaiconure/Hotkeys/releases).
 
 ## Overview
-Hotkeys gives you a way to bind shortcuts to swap between your alts. It supports 30 unique slots, and it allows you to bind multiple characters to a single slot. This makes it extremely flexible. 
+Hotkeys provides a C++/Win32 window manager application, wrapped into an addon that can be run right out of your FFXI UX. It gives you a way to bind shortcuts to swap between your alts. It supports 30 unique shortcut slots, and it allows you to bind multiple characters to a single slot. This makes it extremely flexible. 
 
 Why bind multiple characters to a single slot? Let's say you have `Luke` and `Leia` both on the same account. You could run this command to bind them both to one hotkey:
 
@@ -20,4 +20,10 @@ This will sound a bit confusing, but `n` in the above examples represent the **l
 hk window show
 ```
 
-This is basically a C++/Win32 window manager wrapped into an addon that can be run right out of your FFXI UX.
+If you're not a fan of key binds, or just don't like my key binds, you can run commands directly. The same `Luke` and `Leia` setup we discussed above can be duplicated with this command:
+
+```
+hk window active Luke Leia
+```
+
+This gives you a way to use whatever keys you want, or to possibly macro them into the game.
