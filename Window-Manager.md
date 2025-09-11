@@ -1,3 +1,7 @@
+## Installation
+You can get the latest version of Hotkeys via our [releases page](https://github.com/Kaiconure/Hotkeys/releases).
+
+## Overview
 Hotkeys gives you a way to bind shortcuts to swap between your alts. It supports 30 unique slots, and it allows you to bind multiple characters to a single slot. This makes it extremely flexible. 
 
 Why bind multiple characters to a single slot? Let's say you have `Luke` and `Leia` both on the same account. You could run this command to bind them both to one hotkey:
