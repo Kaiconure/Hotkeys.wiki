@@ -44,7 +44,7 @@ These would result in binds to `Win+Shift+2` and `Win+Shift+3` respectively.
 If you're not a fan of key binds, or just don't like my key binds, you can run commands directly. The same `Luke` and `Leia` setup we discussed above can be duplicated with this command:
 
 ```
-hk window active Luke Leia
+hk window activate Luke Leia
 ```
 
 This gives you a way to use whatever keys you want, or to possibly macro them into the game.
