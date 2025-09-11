@@ -2,7 +2,7 @@
 You can get the latest version of Hotkeys via our [releases page](https://github.com/Kaiconure/Hotkeys/releases).
 
 ## Overview
-Hotkeys provides a C++/Win32 window manager application, wrapped into an addon that can be run right out of your FFXI UX. It gives you a way to bind shortcuts to swap between your alts. It supports 30 unique shortcut slots, and it allows you to bind multiple characters to a single slot. This makes it extremely flexible. 
+Hotkeys provides a C++/Win32 window manager feature, wrapped into an addon that can be run right out of your FFXI experience. It gives you a way to bind shortcuts to swap between your alts. It supports 30 unique shortcut slots, and it allows you to bind multiple characters to a single slot. This makes it extremely flexible. 
 
 Why bind multiple characters to a single slot? Let's say you have `Luke` and `Leia` both on the same account. You could run this command to bind them both to one hotkey:
 
@@ -14,7 +14,10 @@ Now, whenever you hit `Win+Shift+1`, the addon will go through the list of `Luke
 
 You can use slot numbers from 0 to 29 (that's the 30 total). The range 0-9 is bound to `Win+Shift+n`; then 10-19 gets `Win+Alt+n`; and finally, 20-29 gets `Win+Ctrl+n`. 
 
-This will sound a bit confusing, but `n` in the above examples represents the **last digit** of the bind slot. So a bind to 14 would get `Win+Alt+4`. A bind to 29 would get `Win+Ctrl+9`. Sorry for the confusion, but you can run this command to view the bindings in a human-readable way:
+In these cases, the _n_ part is the last digest of the slot number. A bind to slot 5 would get `Win+Shift+5`. A bind to slot 14 would get `Win+Alt+4`. A bind to slot 29 would get `Win+Ctrl+9`.
+
+
+You can run this command to view the assigned slots and their bindings in a human-readable way:
 
 ```
 hk window show
@@ -24,7 +27,7 @@ You could then bind your other accounts to subsequent slots:
 
 ```
 hk window set 2 Han Chewy
-hk window set 3 Boba Jango
+hk window set 3 Boba
 ```
 
 These would result in binds to `Win+Shift+2` and `Win+Shift+3` respectively.
