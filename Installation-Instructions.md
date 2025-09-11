@@ -1,4 +1,4 @@
-### Notice: When upgrading to 1.0.4 from 1.0.3, you can safely ignore overwrite errors for hotkeys_native.dll. No DLL changes were made between these versions.
+***Notice: When upgrading to 1.0.4 from 1.0.3, you can safely ignore overwrite errors for hotkeys_native.dll. No DLL changes were made between these versions.***
 
 ## Important
 Hotkeys depends on the the `send` addon, which must be both installed and active on all toons. This is available directly from Windower.
