@@ -1,4 +1,4 @@
-As mentioned previous, the Hotkeys window manager supports three groups of ten hotkeys:
+As mentioned previously, the Hotkeys window manager supports three groups of ten hotkeys:
 
 - **Group 1** - This includes slots 0-9, bound to `Win+Shift+n` where _n_ is the slot number.
 - **Group 2** - This includes slots 10-19, bound to `Win+Alt+n` where _n_ is the last digit of the slot number. For example, slot #14 would be bound to `Win+Alt+4`.
