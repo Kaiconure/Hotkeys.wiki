@@ -28,7 +28,11 @@ The latter is a shortcut; you can replace `window` with `win` in any window mana
   <img alt="Output of hk win gk" src="https://github.com/user-attachments/assets/7019bf3f-48f3-49dd-8120-053651ed20e2" />
 </p>
 
-Now, to actually change your keymapping, you'd use a command such as the following:
+Now, to actually change your keymapping, you'd use a command such as the following. Both are equivalent, but the latter uses the shorthand format.
+
+```
+hk window groupkey 1 !~
+```
 
 ```
 hk win gk 1 !~
