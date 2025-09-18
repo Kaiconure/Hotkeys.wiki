@@ -18,8 +18,8 @@ Trust commands allow you to manage named sets of trusts that can be easily calle
 - `hk trust call [<set-name>]` - Calls all trusts in your currently active set. If a `<set-name>` value is specified, all trusts in _that_ set will be called instead. Accessed via the `Win+T` hotkey.
 - `hk trust release`, `hk trust return` - Releases all summoned trusts. Accessed via the `Win+Shift+T` hotkey.
 - `hk trust set <set-name>` - Sets your currently active set to `<set-name>`. If no set with that name exists, a new, empty set is created.
-- `hk trust save [<set-name>] - Identifies all trusts currently active in your party, and saves them to your current set. If a `<set-name>` value is specified, they will be saved to that set instead.
-- `hk trust list [<set-name>] - Lists all trusts in your currently active set. If a `<set-name>` value is specified, the trusts in that set will be listed instead.
+- `hk trust save [<set-name>]` - Identifies all trusts currently active in your party, and saves them to your current set. If a `<set-name>` value is specified, they will be saved to that set instead.
+- `hk trust list [<set-name>]` - Lists all trusts in your currently active set. If a `<set-name>` value is specified, the trusts in that set will be listed instead.
 - `hk trust delete <set-name>` - Deletes the set with the specified name. If the set is currently active, your `default` set will be activated. The `default` set cannot be deleted.
 - `hk trust sets` - Lists all trust sets.
 
