@@ -15,8 +15,8 @@ Gear commands allow you to manage named sets of gear. Unlike other command categ
 
 ### Commands
 - `hk gear current` - Shows all of your currently equipped gear. This will output up to 16 lines of formatted text (empty slots will still be shown).
-- `hk gear save <set-name>` - Saves all of your currently equipped gear to a set with the specified name. If the set already exists, it will be overwritten. Remember that sets are job-specific, your `battle` set for WAR will not interfere with (or overwrite) your `battle` set for SAM.
 - `hk gear equip <set-name> [save-tp]` - Equips all gear from the specified set name. The `save-tp` flag is optional, and if specified then any swap that would reset TP will be skipped (no `main`, `sub`, or `ranged` slot changes will happen).
+- `hk gear save <set-name>` - Saves all of your currently equipped gear to a set with the specified name. If the set already exists, it will be overwritten. Remember that sets are job-specific, your `battle` set for WAR will not interfere with (or overwrite) your `battle` set for SAM.
 - `hk gear sets` - Lists all gear set names saved for your current job.
 
 ### Hotkeys
