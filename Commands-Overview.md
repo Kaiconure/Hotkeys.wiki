@@ -19,8 +19,8 @@ Gear commands allow you to manage named sets of gear. Unlike other command categ
 - `hk gear equip <set-name> [save-tp]` - Equips all gear from the specified set name. The `save-tp` flag is optional, and if specified then any swap that would reset TP will be skipped (no `main`, `sub`, or `ranged` slot changes will happen).
 - `hk gear sets` - Lists all gear set names saved for your current job.
 
-### Commands
-
+### Hotkeys
+_None configured_
 
 ## Mounts
 Mount commands allows you to manage a list of favorite mounts, which can then be called forth via hotkey.
