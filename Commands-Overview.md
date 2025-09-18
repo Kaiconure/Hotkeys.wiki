@@ -1,3 +1,26 @@
+A quick refresher on how command line documentation works:
+
+- Anything in angle brackets, such as `<your-name>`, is a placeholder. It should be replaced with an appropriate value based on the text found within the placeholder. If your name is Bob, then `<your-name>` would be replaced with `Bob`.
+- Anything in square brackets, such as `[show-love]`, is optional. The documentation will describe the default behavior to expect when an optional value is omitted. Something like _If show-love is not specified, you will stare awkwardly toward the ceiling until the conversation comes to a close_.
+- Anything separated by the vertical bar, `|`, represents a list of possible alternatives. So `show-love|show-ambivalence|show-anger` means you need to pick any one of the three reactions. 
+
+These rules can be combined. It's possible to have optional placeholders, such as `[<your-name>]`. In this case, you _could_ specify `Bob` if you wanted to, but it's not necessary. 
+
+Similarly, `[show-love|show-ambivalence|show-anger]` means you can _optionally_ pick from one of the three reactions.
+
+## Gear
+Gear commands allow you to manage named sets of gear. Unlike other command categories, _gear sets are job-specific_. This means that you can have sets named `battle`, `casting`, `weapon-skill`, and so on, for each job on a given character.
+
+> **Important** Gear commands are not currently able to distinguish between different flavors of augment on the same base item. This has been solved in my other addons, but I have not yet ported that over to Hotkeys. It will be made available in a future update.
+
+### Commands
+- `hk gear current` - Shows all of your currently equipped gear. This will output up to 16 lines of formatted text (empty slots will still be shown).
+- `hk gear save <set-name>` - Saves all of your currently equipped gear to a set with the specified name. If the set already exists, it will be overwritten. Remember that sets are job-specific, your `battle` set for WAR will not interfere with (or overwrite) your `battle` set for SAM.
+- `hk gear equip <set-name> [save-tp]` - Equips all gear from the specified set name. The `save-tp` flag is optional, and if specified then any swap that would reset TP will be skipped (no `main`, `sub`, or `ranged` slot changes will happen).
+
+### Commands
+
+
 ## Mounts
 Mount commands allows you to manage a list of favorite mounts, which can then be called forth via hotkey.
 
