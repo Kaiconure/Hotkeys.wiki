@@ -51,5 +51,10 @@ Trust commands allow you to manage named sets of trusts that can be easily calle
 - `Win+T` - Calls all trusts in your current set. You must be the party leader.
 - `Win+Shift+T` - Releases all trusts. You must be the party leader.
 
-# Work in Progress 
-This page is under construction.
+# Window Manager
+Window manager commands are designed to assist you in managing multiple alts on the same computer. Notably, you can set up hotkeys to switch from one named alt to another.
+
+# Commands
+- `hk window activate <alt-name-list>` - Activates the FFXI window associated with the first matching alt name from the list. This command is _generally_ designed to be used indirectly via group keys (see below), but it's provided here in case you want to bind/macro your own sets.
+- `hk window list'
+
