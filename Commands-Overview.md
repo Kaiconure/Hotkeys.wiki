@@ -54,15 +54,20 @@ Trust commands allow you to manage named sets of trusts that can be easily calle
 # Window Manager
 Window manager commands are designed to assist you in managing multiple alts on the same computer. Notably, you can set up hotkeys to switch from one named alt to another.
 
-There are 30 slots, separated into three "groups". Slots 0-9 are group 1 and are bound by default to `Win-Shift`. Slots 10-19 are group 2, and are bound by default to `Win+Alt`. And finally, slots 20-29 are group 3 and are bound by default to `Win+Ctrl`.
+There are 30 slots, separated into three "groups". Slots 0-9 are group 1 and are bound by default to `Win+Shift`. Slots 10-19 are group 2, and are bound by default to `Win+Alt`. And finally, slots 20-29 are group 3 and are bound by default to `Win+Ctrl`.
 
 The window manager provides a _lot_ of options, so there's a specific page for it [here](https://github.com/Kaiconure/Hotkeys/wiki/Window-Manager). The following is just an overview of the specific commands that Hotkeys provides.
 
-# Commands
+### Commands
 - `hk window activate <alt-name-list>` - Activates the FFXI window associated with the first matching alt name from the list. This command is _generally_ designed to be used indirectly via group keys (see below), but it's provided here in case you want to bind/macro your own sets.
 - `hk window groupkey <group> <base-keys>` - Allows you to set the base keys assigned to the given group (1, 2, or 3). This should be one or more of the "Supported Modifiers" listed on the main [Windower input documentation](https://docs.windower.net/commands/input/#bind--keyboard_bind) page. For example, running `//hk window groupkey 1 !~` would assign `!~` (`Alt+Shift`) to group 1.
 - `hk window reset` - Unassigns all slots.
 - `hk window set <slot> <name-list>` - Assigns the specified name(s) to a slot. For example, `//hk window set 3 Luke` or `//hk window set 19 Han Chewy`.
 - `hk window show` or `hk window list` - Lists the slot number, key bind, and associated names for each assigned slot.
 - `hk window unset <slot>` - Unsets (unassigns) the specified slot number.
+
+### Hotkeys
+- `Win+Shift+n` - Switch to the _n-th_ window from group 1. The base hotkey (`Win+Shift`) can be overridden with the `groupkey 1` window manager command.
+- `Win+Alt+n` - Switch to the _n-th_ window from group 2. The base hotkey (`Win+Alt`) can be overridden with the `groupkey 2` window manager command.
+- `Win+Ctrl+n` - Switch to the _n-th_ window from group 3. The base hotkey (`Win+Ctrl`) can be overridden with the `groupkey 3` window manager command.
 
