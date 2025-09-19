@@ -54,7 +54,11 @@ Trust commands allow you to manage named sets of trusts that can be easily calle
 # Window Manager
 Window manager commands are designed to assist you in managing multiple alts on the same computer. Notably, you can set up hotkeys to switch from one named alt to another.
 
+There are 30 slots, separated into three "groups". Slots 0-9 are group 1 and are bound by default to `Win-Shift`. Slots 10-19 are group 2, and are bound by default to `Win+Alt`. And finally, slots 20-29 are group 3 and are bound by default to `Win+Ctrl`.
+
+The window manager provides a _lot_ of options, so there's a specific page for it [here](https://github.com/Kaiconure/Hotkeys/wiki/Window-Manager). The following is just an overview of the specific commands that Hotkeys provides.
+
 # Commands
 - `hk window activate <alt-name-list>` - Activates the FFXI window associated with the first matching alt name from the list. This command is _generally_ designed to be used indirectly via group keys (see below), but it's provided here in case you want to bind/macro your own sets.
-- `hk window list'
+- `hk window show' or `hk window list` - Lists the 
 
