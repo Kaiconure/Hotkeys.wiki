@@ -73,4 +73,4 @@ The window manager provides a _lot_ of options, so there's a specific page for i
 
 ## Miscellaneous
 ### NPC Activation
-You can have every alt on your computer activate the same NPC as your main at once. To do so, have any one of your characters target the NPC/door/homepoint in question, and hit `Win+Shift+A`. This will cause every alt within range to activate that target together.
+- `Win+ Shift+A` - Have every alt on your computer activate the same NPC at once. To do so, have any one of your characters target the NPC/door/homepoint in question, and hit `Win+Shift+A`. This will cause every alt within range to activate that target together.
