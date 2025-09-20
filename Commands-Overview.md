@@ -60,9 +60,9 @@ The window manager provides a _lot_ of options, so there's a specific page for i
 
 ### Commands
 - `hk window activate <alt-name-list>` - Activates the FFXI window associated with the first matching alt name from the list. This command is _generally_ designed to be used indirectly via group keys (see below), but it's provided here in case you want to bind/macro your own sets.
-- `hk window groupkey <group> <base-keys>` - Allows you to set the base keys assigned to the given group (1, 2, or 3). This should be one or more of the "Supported Modifiers" listed on the main [Windower input documentation](https://docs.windower.net/commands/input/#bind--keyboard_bind) page. For example, running `//hk window groupkey 1 !~` would assign `!~` (`Alt+Shift`) to group 1.
+- `hk window groupkey <group> <base-keys>` - Allows you to set the base keys assigned to the given group (1, 2, or 3). This should be one or more of the "Supported Modifiers" listed on the main [Windower input documentation](https://docs.windower.net/commands/input/#bind--keyboard_bind) page. For example, running `hk window groupkey 1 !~` would assign `!~` (`Alt+Shift`) to group 1.
 - `hk window reset` - Unassigns all slots.
-- `hk window set <slot> <name-list>` - Assigns the specified name(s) to a slot. For example, `//hk window set 3 Luke` or `//hk window set 19 Han Chewy`.
+- `hk window set <slot> <name-list>` - Assigns the specified name(s) to a slot. For example, `hk window set 3 Luke` or `hk window set 19 Han Chewy`.
 - `hk window show` or `hk window list` - Lists the slot number, key bind, and associated names for each assigned slot.
 - `hk window unset <slot>` - Unsets (unassigns) the specified slot number.
 
@@ -71,6 +71,6 @@ The window manager provides a _lot_ of options, so there's a specific page for i
 - `Win+Alt+n` - Switch to the _n-th_ window from group 2. The base hotkey (`Win+Alt`) can be overridden with the `groupkey 2` window manager command.
 - `Win+Ctrl+n` - Switch to the _n-th_ window from group 3. The base hotkey (`Win+Ctrl`) can be overridden with the `groupkey 3` window manager command.
 
-## Miscellaneous
+## Miscellaneous Hotkeys
 ### NPC Activation
-- `Win+ Shift+A` - Have every alt on your computer activate the same NPC at once. To do so, have any one of your characters target the NPC/door/homepoint in question, and hit `Win+Shift+A`. This will cause every alt within range to activate that target together.
+- `Win+Shift+A` - Have every alt on your computer activate the same NPC at once. To do so, have any one of your characters target the NPC/door/homepoint in question, and hit `Win+Shift+A`. This will cause every alt within range to activate that target together.
