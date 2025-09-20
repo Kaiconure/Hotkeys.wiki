@@ -51,7 +51,7 @@ Trust commands allow you to manage named sets of trusts that can be easily calle
 - `Win+T` - Calls all trusts in your current set. You must be the party leader.
 - `Win+Shift+T` - Releases all trusts. You must be the party leader.
 
-# Window Manager
+## Window Manager
 Window manager commands are designed to assist you in managing multiple alts on the same computer. Notably, you can set up hotkeys to switch from one named alt to another.
 
 There are 30 slots, separated into three "groups". Slots 0-9 are group 1 and are bound by default to `Win+Shift`. Slots 10-19 are group 2, and are bound by default to `Win+Alt`. And finally, slots 20-29 are group 3 and are bound by default to `Win+Ctrl`.
@@ -71,3 +71,6 @@ The window manager provides a _lot_ of options, so there's a specific page for i
 - `Win+Alt+n` - Switch to the _n-th_ window from group 2. The base hotkey (`Win+Alt`) can be overridden with the `groupkey 2` window manager command.
 - `Win+Ctrl+n` - Switch to the _n-th_ window from group 3. The base hotkey (`Win+Ctrl`) can be overridden with the `groupkey 3` window manager command.
 
+## Miscellaneous
+### NPC Activation
+You can have every alt on your computer activate the same NPC as your main at once. To do so, have any one of your characters target the NPC/door/homepoint in question, and hit `Win+Shift+A`. This will cause every alt within range to activate that target together.
